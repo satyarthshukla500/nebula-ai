@@ -1,0 +1,14 @@
+node_modules
+.next
+dist
+build
+.env
+.env.*
+!.env.example
+env*.txt
+npm-debug.log
+.DS_Store
+*.pem
+*.md
+.vscode/
+tsconfig.tsbuildinfo
