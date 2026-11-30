@@ -91,7 +91,6 @@ nebula-ai-fullstack/
 │   └── schemas.md               # MongoDB schema documentation
 ├── public/                      # Static assets
 ├── .env.example                 # Environment variables template
-├── SETUP_GUIDE.md              # Detailed setup instructions
 └── README.md                    # This file
 ```
 
@@ -107,7 +106,7 @@ npm install
 
 ### 2. Set Up Services
 
-Follow the detailed [SETUP_GUIDE.md](./SETUP_GUIDE.md) to configure:
+Configure:
 1. Supabase (Database + Auth)
 2. MongoDB Atlas (Project Memory)
 3. AWS (Bedrock, S3, Rekognition)
@@ -402,11 +401,8 @@ __tests__/
 - Check spam folder
 - Try different SMTP provider
 
-See [SETUP_GUIDE.md](./SETUP_GUIDE.md) for more troubleshooting.
-
 ## Documentation
 
-- [Setup Guide](./SETUP_GUIDE.md) - Detailed setup instructions
 - [MongoDB Schemas](./mongodb/schemas.md) - MongoDB schema documentation
 - [API Documentation](#api-documentation) - API endpoint reference
 
